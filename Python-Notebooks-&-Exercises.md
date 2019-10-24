@@ -4,6 +4,11 @@ Notebooks
 
 ***
 
+* [If ... else ...](https://docs.python.org/3/tutorial/controlflow.html#more-control-flow-tools)
+* [Defining Functions ... **def** ](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+
+***
+
 Try these small exercises out !!!
 
 > Assume data whenever required
