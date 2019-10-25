@@ -2,6 +2,12 @@ Notebooks
 
 [DataStructures](https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/DataStructures.ipynb)
 
+Project - I 
+
+[Identifying Prime Number](https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Project%20--%20Python%20Basics.ipynb)
+
+* Write the code to determine a given number is prime or not
+
 ***
 
 * [If ... else ...](https://docs.python.org/3/tutorial/controlflow.html#more-control-flow-tools)
