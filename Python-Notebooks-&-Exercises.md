@@ -2,6 +2,12 @@ Notebooks
 
 [DataStructures](https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/DataStructures.ipynb)
 
+[Practice Material I](https://github.com/leriomaggio/python-in-a-notebook)
+
+[Practice Material II](https://github.com/iitmcvg/Python-Exercises) (_Exercise I will be sufficient for now._)
+
+***
+
 Project - I 
 
 [Identifying Prime Number](https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Project%20--%20Python%20Basics.ipynb)
