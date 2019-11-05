@@ -29,3 +29,8 @@ Try these small exercises out !!!
 2. Create dictionary with keys as number and value as a cube of the number.
 3. Create a string and convert it to lower,upper,title case and print those.
 4. Given a list, print out the unique elements from the list.
+
+
+***
+
+[Quick Start Numpy](https://docs.scipy.org/doc/numpy/user/quickstart.html)
