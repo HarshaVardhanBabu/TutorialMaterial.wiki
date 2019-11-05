@@ -34,3 +34,6 @@ Try these small exercises out !!!
 ***
 
 [Quick Start Numpy](https://docs.scipy.org/doc/numpy/user/quickstart.html)
+
+
+***
