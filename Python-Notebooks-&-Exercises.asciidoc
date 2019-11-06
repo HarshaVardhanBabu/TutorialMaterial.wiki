@@ -37,3 +37,15 @@ Try these small exercises out !!!
 
 
 ***
+
+### Matplotlib exercise 
+
+Plot the following functions 
+. y = x^2 (square of x)
+. y = x^3 (cube of x)
+
+Try plotting on the same axis and two different axes. 
+
+Hint: Use plt.subplots(1,1) for one axis and plt.subplots(1,2) for two axis and this returns axes array
+
+***
