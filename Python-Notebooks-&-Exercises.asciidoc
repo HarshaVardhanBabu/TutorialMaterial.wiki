@@ -49,3 +49,8 @@ Try plotting on the same axis and two different axes.
 Hint: Use plt.subplots(1,1) for one axis and plt.subplots(1,2) for two axis and this returns axes array
 
 ***
+
+### Exercise on Pandas Series 
+
+https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise_Series.ipynb[Simple Series Exercise]
+
