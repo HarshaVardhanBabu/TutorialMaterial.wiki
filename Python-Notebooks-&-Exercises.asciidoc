@@ -54,3 +54,6 @@ Hint: Use plt.subplots(1,1) for one axis and plt.subplots(1,2) for two axis and 
 
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise_Series.ipynb[Simple Series Exercise]
 
+### Exercise on Pandas Dataframe
+
+https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise2.ipynb[Intro to data analysis using Pandas]
