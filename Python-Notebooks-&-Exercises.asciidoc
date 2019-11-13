@@ -59,3 +59,5 @@ https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise_Seri
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise2.ipynb[Intro to data analysis using Pandas]
 
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/GroupBy_Exercise.ipynb[Exercise on GroupBy]
+
+https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Merge_Exercises.ipynb[Exercise on merge and concat]
