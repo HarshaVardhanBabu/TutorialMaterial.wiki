@@ -61,3 +61,5 @@ https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Excercise2.ipy
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/GroupBy_Exercise.ipynb[Exercise on GroupBy]
 
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Merge_Exercises.ipynb[Exercise on merge and concat]
+
+https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Apply_Exercises.ipynb[Exercise on apply]
