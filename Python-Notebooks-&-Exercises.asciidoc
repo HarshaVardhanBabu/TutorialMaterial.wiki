@@ -63,3 +63,5 @@ https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/GroupBy_Exerci
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Merge_Exercises.ipynb[Exercise on merge and concat]
 
 https://github.com/HarshaVardhanBabu/TutorialMaterial/blob/master/Apply_Exercises.ipynb[Exercise on apply]
+
+💣 https://github.com/guipsamora/pandas_exercises[Hands on Pandas] 💥
